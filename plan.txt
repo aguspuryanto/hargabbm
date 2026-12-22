@@ -1,0 +1,636 @@
+Pertamina terbaru, harga BBM Pertamina per 1 September 2026 yang berlaku di seluruh Indonesia:
+
+1. Provinsi Aceh
+
+Pertamax: Rp16.300
+
+Pertamax Turbo: Rp20.000
+
+Pertamina Dex: Rp25.750
+
+Dexlite: Rp24.200
+
+Pertalite: Rp10.000
+
+Biosolar: Rp6.800
+
+2. Free Trade Zone (FTZ) Sabang
+
+Pertamax: Rp14.950
+
+Dexlite: Rp22.150
+
+Pertalite: Rp10.000
+
+Biosolar: Rp6.800
+
+3. Provinsi Sumatera Utara
+
+Pertamax: Rp16.300
+
+Pertamax Turbo: Rp20.000
+
+Pertamina Dex: Rp25.750
+
+Dexlite: Rp24.200
+
+Pertalite: Rp10.000
+
+Biosolar: Rp6.800
+
+4. Provinsi Sumatera Barat
+
+Pertamax: Rp16.650
+
+Pertamax Turbo: Rp20.450
+
+Pertamina Dex: Rp26.300
+
+Dexlite: Rp24.750
+
+Pertalite: Rp10.000
+
+Biosolar: Rp6.800
+
+5. Provinsi Riau
+
+Pertamax: Rp16.650
+
+Pertamax Turbo: Rp20.450
+
+Pertamina Dex: Rp26.300
+
+Dexlite: Rp24.750
+
+Pertalite: Rp10.000
+
+Biosolar: Rp6.800
+
+6. Provinsi Kepulauan Riau
+
+Pertamax: Rp16.650
+
+Pertamax Turbo: Rp20.450
+
+Pertamina Dex: Rp26.300
+
+Dexlite: Rp24.750
+
+Pertalite: Rp10.000
+
+Biosolar: Rp6.800
+
+7. Free Trade Zone (FTZ) Batam
+
+Pertamax: Rp15.150
+
+Pertamax Turbo: Rp18.550
+
+Pertamina Dex: Rp23.950
+
+Dexlite: Rp22.500
+
+Pertalite: Rp10.000
+
+Biosolar: Rp6.800
+
+8. Provinsi Jambi
+
+Pertamax: Rp16.300
+
+Pertamax Turbo: Rp20.000
+
+Pertamina Dex: Rp25.750
+
+Dexlite: Rp24.200
+
+Pertalite: Rp10.000
+
+Biosolar: Rp6.800
+
+9. Provinsi Bengkulu
+
+Pertamax: Rp16.300
+
+Pertamax Turbo: Rp20.000
+
+Pertamina Dex: Rp25.750
+
+Dexlite: Rp24.200
+
+Pertalite: Rp10.000
+
+Biosolar: Rp6.800
+
+10. Provinsi Sumatera Selatan
+
+Pertamax: Rp16.300
+
+Pertamax Turbo: Rp20.000
+
+Pertamina Dex: Rp25.750
+
+Dexlite: Rp24.200
+
+Pertalite: Rp10.000
+
+Biosolar: Rp6.800
+
+11. Provinsi Bangka Belitung
+
+Pertamax: Rp16.300
+
+Pertamax Turbo: Rp20.000
+
+Pertamina Dex: Rp25.750
+
+Dexlite: Rp24.200
+
+Pertalite: Rp10.000
+
+Biosolar: Rp6.800
+
+12. Provinsi Lampung
+
+Pertamax: Rp16.300
+
+Pertamax Turbo: Rp20.000
+
+Pertamina Dex: Rp25.750
+
+Dexlite: Rp24.200
+
+Pertalite: Rp10.000
+
+Biosolar: Rp6.800
+
+13. Provinsi DKI Jakarta
+
+Pertamax: Rp15.950
+
+Pertamax Turbo: Rp19.600
+
+Pertamax Green: Rp16.600
+
+Pertamina Dex: Rp25.200
+
+Dexlite: Rp23.700
+
+Pertalite: Rp10.000
+
+Biosolar: Rp6.800
+
+14. Provinsi Banten
+
+Pertamax: Rp15.950
+
+Pertamax Turbo: Rp19.600
+
+Pertamax Green: Rp16.600
+
+Pertamina Dex: Rp25.200
+
+Dexlite: Rp23.700
+
+Pertalite: Rp10.000
+
+Biosolar: Rp6.800
+
+15. Provinsi Jawa Barat
+
+Pertamax: Rp15.950
+
+Pertamax Turbo: Rp19.600
+
+Pertamax Green: Rp16.600
+
+Pertamina Dex: Rp25.200
+
+Dexlite: Rp23.700
+
+Pertalite: Rp10.000
+
+Biosolar: Rp6.800
+
+16. Provinsi Jawa Tengah
+
+Pertamax: Rp15.950
+
+Pertamax Turbo: Rp19.600
+
+Pertamax Green: Rp16.600
+
+Pertamina Dex: Rp25.200
+
+Dexlite: Rp23.700
+
+Pertalite: Rp10.000
+
+Biosolar: Rp6.800
+
+17. Provinsi DI Yogyakarta
+
+Pertamax: Rp15.950
+
+Pertamax Turbo: Rp19.600
+
+Pertamax Green: Rp16.600
+
+Pertamina Dex: Rp25.200
+
+Dexlite: Rp23.700
+
+Pertalite: Rp10.000
+
+Biosolar: Rp6.800
+
+18. Provinsi Jawa Timur
+
+Pertamax: Rp15.950
+
+Pertamax Turbo: Rp19.600
+
+Pertamax Green: Rp16.600
+
+Pertamina Dex: Rp25.200
+
+Dexlite: Rp23.700
+
+Pertalite: Rp10.000
+
+Biosolar: Rp6.800
+
+19. Provinsi Bali
+
+Pertamax: Rp15.950
+
+Pertamax Turbo: Rp19.600
+
+Pertamina Dex: Rp25.200
+
+Dexlite: Rp23.700
+
+Pertalite: Rp10.000
+
+Biosolar: Rp6.800
+
+20. Provinsi Nusa Tenggara Barat
+
+Pertamax: Rp15.950
+
+Pertamax Turbo: Rp19.600
+
+Pertamina Dex: Rp25.200
+
+Dexlite: Rp23.700
+
+Pertalite: Rp10.000
+
+Biosolar: Rp6.800
+
+21. Provinsi Nusa Tenggara Timur
+
+Pertamax: Rp15.950
+
+Pertamax Turbo: Rp19.600
+
+Pertamina Dex: Rp25.200
+
+Dexlite: Rp23.700
+
+Pertalite: Rp10.000
+
+Biosolar: Rp6.800
+
+22. Provinsi Kalimantan Barat
+
+Pertamax: Rp16.300
+
+Pertamax Turbo: Rp20.000
+
+Pertamina Dex: Rp25.750
+
+Dexlite: Rp24.200
+
+Pertalite: Rp10.000
+
+Biosolar: Rp6.800
+
+23. Provinsi Kalimantan Tengah
+
+Pertamax: Rp16.300
+
+Pertamax Turbo: Rp20.000
+
+Pertamina Dex: Rp25.750
+
+Dexlite: Rp24.200
+
+Pertalite: Rp10.000
+
+Biosolar: Rp6.800
+
+24. Provinsi Kalimantan Selatan
+
+Pertamax: Rp16.300
+
+Pertamax Turbo: Rp20.000
+
+Pertamina Dex: Rp25.750
+
+Dexlite: Rp24.200
+
+Pertalite: Rp10.000
+
+Biosolar: Rp6.800
+
+25. Provinsi Kalimantan Timur
+
+Pertamax: Rp16.300
+
+Pertamax Turbo: Rp20.000
+
+Pertamina Dex: Rp25.750
+
+Dexlite: Rp24.200
+
+Pertalite: Rp10.000
+
+Biosolar: Rp6.800
+
+26. Provinsi Kalimantan Utara
+
+Pertamax: Rp16.650
+
+Pertamax Turbo: Rp20.450
+
+Pertamina Dex: Rp26.300
+
+Dexlite: Rp24.750
+
+Pertalite: Rp10.000
+
+Biosolar: Rp6.800
+
+27. Provinsi Sulawesi Utara
+
+Pertamax: Rp16.300
+
+Pertamax Turbo: Rp20.000
+
+Pertamina Dex: Rp25.750
+
+Dexlite: Rp24.200
+
+Pertalite: Rp10.000
+
+Biosolar: Rp6.800
+
+28. Provinsi Gorontalo
+
+Pertamax: Rp16.300
+
+Pertamax Turbo: Rp20.000
+
+Pertamina Dex: Rp25.750
+
+Dexlite: Rp24.200
+
+Pertalite: Rp10.000
+
+Biosolar: Rp6.800
+
+29. Provinsi Sulawesi Tengah
+
+Pertamax: Rp16.300
+
+Pertamax Turbo: Rp20.000
+
+Pertamina Dex: Rp25.750
+
+Dexlite: Rp24.200
+
+Pertalite: Rp10.000
+
+Biosolar: Rp6.800
+
+30. Provinsi Sulawesi Tenggara
+
+Pertamax: Rp16.300
+
+Pertamax Turbo: Rp20.000
+
+Pertamina Dex: Rp25.750
+
+Dexlite: Rp24.200
+
+Pertalite: Rp10.000
+
+Biosolar: Rp6.800
+
+31. Provinsi Sulawesi Selatan
+
+Pertamax: Rp16.300
+
+Pertamax Turbo: Rp20.000
+
+Pertamina Dex: Rp25.750
+
+Dexlite: Rp24.200
+
+Pertalite: Rp10.000
+
+Biosolar: Rp6.800
+
+32. Provinsi Sulawesi Barat
+
+Pertamax: Rp16.300
+
+Pertamax Turbo: Rp20.000
+
+Pertamina Dex: Rp25.750
+
+Dexlite: Rp24.200
+
+Pertalite: Rp10.000
+
+Biosolar: Rp6.800
+
+33. Provinsi Maluku
+
+Pertamax: Rp16.300
+
+Dexlite: Rp24.200
+
+Pertalite: Rp10.000
+
+Biosolar: Rp6.800
+
+34. Provinsi Maluku Utara
+
+Pertamax: Rp16.300
+
+Dexlite: Rp24.200
+
+Pertalite: Rp10.000
+
+Biosolar: Rp6.800
+
+35. Provinsi Papua
+
+Pertamax: Rp16.300
+
+Pertamax Turbo: Rp20.000
+
+Dexlite: Rp24.200
+
+Pertalite: Rp10.000
+
+Biosolar: Rp6.800
+
+36. Provinsi Papua Barat
+
+Pertamax: Rp16.300
+
+Pertamina Dex: Rp25.750
+
+Dexlite: Rp24.200
+
+Pertalite: Rp10.000
+
+Biosolar: Rp6.800
+
+37. Provinsi Papua Selatan
+
+Pertamax: Rp16.300
+
+Dexlite: Rp24.200
+
+Pertalite: Rp10.000
+
+Biosolar: Rp6.800
+
+38. Provinsi Papua Pegunungan
+
+Pertamax: Rp16.300
+
+Dexlite: Rp24.200
+
+Pertalite: Rp10.000
+
+Biosolar: Rp6.800
+
+39. Provinsi Papua Tengah
+
+Pertamax: Rp16.300
+
+Dexlite: Rp24.200
+
+Pertalite: Rp10.000
+
+Biosolar: Rp6.800
+
+40. Provinsi Papua Barat Daya
+
+Pertamax: Rp16.300
+
+Pertamina Dex: Rp25.750
+
+Dexlite: Rp24.200
+
+Pertalite: Rp10.000
+
+Biosolar: Rp6.800
+
+buatkan aplikasi yang bermanfaat untuk semua orang berhubungan dengan  harga BBM
+
+----
+
+Saya sarankan kita membangun aplikasi **BBM Pintar Indonesia**: aplikasi gratis yang bisa digunakan masyarakat untuk mengecek harga BBM, menghitung biaya perjalanan, dan mengatur pengeluaran bahan bakar.
+
+Saya sudah menyusun rancangan fitur dan struktur aplikasinya, tetapi pembuatan file HTML interaktif belum berhasil diselesaikan karena fasilitas Data Analysis sedang mencapai batas penggunaan. Diperkirakan tersedia kembali sekitar 28 menit, meskipun waktunya tidak dijamin.
+
+## **Konsep aplikasi: BBM Pintar Indonesia**
+
+[Harga BBM Non-Subsidi Naik Tajam 18 April 2026! Pertamax Turbo Tembus Rp19.400 - Salatiga Terkini](https://images.openai.com/static-rsc-4/I2AsRZ65vhNSs5EupZKFzz2yIDc7vpQREb15ND-amGJXpBG72a8A_fqWiVII8hQQMXHllmTM4SGCU11lqhs5yX61Y_711GxTgIVn21eVqgfniBgAbZL5jV4XpB0hRUMt9rpdFXICd5BxUlup5-AnuzlbvD1_qFABmGzm5e1jTVA?purpose=inline)
+
+[salatigaterkini.pikiran-rakyat.com](https://salatigaterkini.pikiran-rakyat.com/nasional/pr-15810148446/harga-bbm-non-subsidi-naik-tajam-18-april-2026-pertamax-turbo-tembus-rp19400?utm_source=chatgpt.com)
+
+**BBM Pintar Indonesia**
+
+Konsep aplikasi gratis
+
+Informasi harga BBM dan kalkulator pengeluaran kendaraan seluruh Indonesia.
+
+## **1. Fitur utama**
+
+**Cek harga BBM seluruh Indonesia**
+
+Pilih provinsi, lihat harga Pertalite, Pertamax, Pertamax Turbo, Dexlite, Pertamina Dex, dan Pertamax Green.
+
+**Kalkulator biaya perjalanan**
+
+Hitung kebutuhan liter dan estimasi biaya BBM berdasarkan jarak, konsumsi kendaraan, dan harga BBM.
+
+**Anggaran BBM bulanan**
+
+Hitung estimasi pengeluaran BBM harian dan bulanan.
+
+**Perbandingan harga antarprovinsi**
+
+Cari wilayah dengan harga BBM lebih murah dan bandingkan harga antarwilayah.
+
+**Bagikan informasi harga BBM**
+
+Buat informasi harga BBM yang mudah dibagikan ke WhatsApp dan media sosial.
+
+## **2. Fitur pengembangan berikutnya**
+
+- Notifikasi ketika harga BBM berubah.
+- Riwayat perubahan harga.
+- Kalkulator biaya BBM mobil dan motor.
+- Estimasi biaya BBM untuk perjalanan antarkota.
+- Perbandingan biaya Pertalite dan Pertamax.
+- Peta SPBU Pertamina.
+- Fitur kontribusi laporan harga dari pengguna.
+
+## **3. Model bisnis**
+
+Aplikasi sebaiknya gratis untuk masyarakat.
+
+Potensi pendapatan:
+
+- Google AdSense.
+- Iklan bengkel dan toko otomotif.
+- Kerja sama asuransi kendaraan.
+- Affiliate produk otomotif.
+- Promosi SPBU dan layanan perjalanan.
+
+## **4. Teknologi yang disarankan**
+
+Karena aplikasi ini cocok dikembangkan menjadi produk digital EzyTekno:
+
+| Komponen | Teknologi                   |
+| -------- | --------------------------- |
+| Frontend | Next.js + Tailwind          |
+| Backend  | Next.js API                 |
+| Database | Supabase                    |
+| Hosting  | Vercel                      |
+| Peta     | Google Maps / OpenStreetMap |
+| SEO      | SEO-friendly                |
+| Mobile   | Responsive PWA              |
+
+**Nama domain yang potensial:** `bbmpintar.id` atau `hargabbm.id`.
+
+## **5. Target aplikasi**
+
+Saya menyarankan MVP pertama berisi empat fitur inti:
+
+1. Cek harga BBM 40 wilayah.
+2. Kalkulator perjalanan.
+3. Kalkulator anggaran bulanan.
+4. Daftar dan pencarian harga BBM.
+
+Data harga yang Anda berikan menjadi data awal bertanggal 1 September 2026, bukan klaim harga real-time. Nantinya perlu mekanisme pembaruan harga dari sumber resmi.
+
+**Target akhirnya:** sebuah aplikasi publik yang ringan, gratis, mudah digunakan, dan berpotensi mendapatkan trafik organik dari Google melalui pencarian seperti "harga Pertamax hari ini", "harga Pertalite Jawa Timur", dan "hitung biaya bensin perjalanan".
