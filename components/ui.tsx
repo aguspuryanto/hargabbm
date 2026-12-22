@@ -42,7 +42,7 @@ export function FuelBadge({ fuel, size = 40 }: { fuel: string; size?: number }) 
   const c = FUEL_COLOR[fuel] ?? '#667085';
   return (
     <span className="fuel-badge" style={{ width: size, height: size, background: c + '1A', color: c }}>
-      <Icon name="drop" size={size * 0.55} />
+      <Icon name="dropFill" size={size * 0.6} />
     </span>
   );
 }

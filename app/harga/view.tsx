@@ -71,8 +71,8 @@ export default function HargaView() {
         <Note>Harga dapat berbeda di setiap wilayah sesuai kebijakan Pertamina. Pastikan kembali harga di SPBU.</Note>
 
         <div className="btn-row">
-          <button className="btn" onClick={share}><Icon name="share" size={20} /> Bagikan ke WA</button>
-          <Link className="btn btn-ghost" href="/lapor"><Icon name="flag" size={20} /> Lapor Harga</Link>
+          <button className="btn" onClick={share}><Icon name="share" size={20} /> Bagikan</button>
+          <Link className="btn btn-ghost" href="/lapor"><Icon name="flag" size={20} /> Lapor</Link>
         </div>
       </main>
     </>
