@@ -14,6 +14,21 @@ Data SPBU disimpan statis di `public/spbu/` (per kotak 1°×1°, dari OpenStreet
 (mengunduh semua SPBU Indonesia dari Overpass; jika server sibuk, coba lagi nanti).
 Tile peta OpenStreetMap publik punya batas pemakaian; ganti penyedia jika trafik besar.
 
+## Laporan SPBU tutup
+
+Pengguna bisa melaporkan SPBU yang tutup atau datanya salah dari halaman Peta SPBU.
+Laporan masuk ke tabel `spbu_reports` (status `pending`); SPBU baru berubah untuk semua pengguna setelah admin memeriksanya:
+
+1. Cek laporan di Supabase (`spbu_reports`). Kolom `spbu_id` adalah id OpenStreetMap, buka di
+   `https://www.openstreetmap.org/<spbu_id>` (cth. `node/4785469849`).
+2. Jika benar, tambahkan baris di `spbu_closed`:
+   - `tutup_permanen` / `data_salah` -> disembunyikan dari peta.
+   - `tutup_sementara` (+ `until` opsional) -> ditandai "Tutup sementara" sampai tanggal itu.
+3. Ubah juga status laporan menjadi `diterima` atau `ditolak`.
+4. Sebaiknya perbaiki juga di OpenStreetMap (cth. tag `disused:amenity=fuel`), lalu `npm run spbu` agar data ikut bersih.
+
+Belum ada pembatasan spam di server; perangkat yang sama hanya bisa melaporkan satu SPBU sekali.
+
 ## Aplikasi Android & iOS (Capacitor)
 
 Isi web dibundel ke dalam aplikasi (static export ke `out/`), jadi aplikasi tetap jalan offline.

@@ -1,6 +1,6 @@
 // Unduh semua SPBU (amenity=fuel) di Indonesia dari OpenStreetMap lalu pecah per kotak 1°x1°
 // ke public/spbu/<lat>_<lon>.json. Jalankan berkala: node scripts/fetch-spbu.mjs
-// Format tiap file: [[lat, lon, nama, alamat], ...]
+// Format tiap file: [[lat, lon, nama, alamat, idOsm], ...]  (idOsm cth. "node/123")
 import { mkdirSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -42,7 +42,7 @@ for (const e of els) {
   const name = String(t.name ?? t.brand ?? 'SPBU').slice(0, 80);
   const key = `${Math.floor(lat)}_${Math.floor(lon)}`;
   if (!tiles.has(key)) tiles.set(key, []);
-  tiles.get(key).push([+lat.toFixed(6), +lon.toFixed(6), name, addr.slice(0, 120)]);
+  tiles.get(key).push([+lat.toFixed(6), +lon.toFixed(6), name, addr.slice(0, 120), `${e.type}/${e.id}`]);
 }
 rmSync(OUT, { recursive: true, force: true });
 mkdirSync(OUT, { recursive: true });

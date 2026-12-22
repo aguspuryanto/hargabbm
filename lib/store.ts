@@ -48,21 +48,50 @@ export async function sync() {
   } catch { return { prices: local, changed: [] as Price[], online: false }; }
 }
 
-/** Kirim antrean laporan; yang gagal disimpan untuk dicoba lagi. */
-export async function flushReports() {
-  const queue = (await get<Report[]>('reports')) ?? [];
+/** Kirim antrean (key IndexedDB = nama tabel Supabase); yang gagal disimpan untuk dicoba lagi. */
+async function flush<T>(table: string) {
+  const queue = (await get<T[]>(table)) ?? [];
   if (!URL_ || !navigator.onLine) return queue.length;
-  const left: Report[] = [];
+  const left: T[] = [];
   for (const r of queue) {
     try {
-      const res = await fetch(`${URL_}/rest/v1/reports`, { method: 'POST', headers, body: JSON.stringify(r) });
+      const res = await fetch(`${URL_}/rest/v1/${table}`, { method: 'POST', headers, body: JSON.stringify(r) });
       if (!res.ok && res.status !== 409) left.push(r);
     } catch { left.push(r); }
   }
-  await set('reports', left);
+  await set(table, left);
   return left.length;
 }
-export async function addReport(r: Report) {
-  await set('reports', [...((await get<Report[]>('reports')) ?? []), r]);
-  return flushReports();
+async function enqueue<T>(table: string, r: T) {
+  await set(table, [...((await get<T[]>(table)) ?? []), r]);
+  return flush<T>(table);
+}
+
+export const flushReports = async () => (await flush<Report>('reports')) + (await flush<SpbuReport>('spbu_reports'));
+export const addReport = (r: Report) => enqueue('reports', r);
+
+// ---------- SPBU tutup ----------
+export type SpbuReason = 'tutup_permanen' | 'tutup_sementara' | 'data_salah';
+export type SpbuReport = { id: string; spbu_id: string; name: string; lat: number; lon: number; reason: SpbuReason; note: string };
+export type SpbuClosed = { spbu_id: string; reason: SpbuReason; until: string | null };
+
+/** Simpan laporan (antrean offline) dan ingat bahwa perangkat ini sudah melaporkan SPBU tsb. */
+export async function addSpbuReport(r: SpbuReport) {
+  const mine = (await get<Record<string, SpbuReason>>('my_spbu_reports')) ?? {};
+  await set('my_spbu_reports', { ...mine, [r.spbu_id]: r.reason });
+  return enqueue('spbu_reports', r);
+}
+export const mySpbuReports = async () => (await get<Record<string, SpbuReason>>('my_spbu_reports')) ?? {};
+
+/** Daftar SPBU tutup yang sudah dikonfirmasi admin; offline = salinan terakhir. */
+export async function closedSpbu(): Promise<SpbuClosed[]> {
+  const cached = (await get<SpbuClosed[]>('spbu_closed')) ?? [];
+  if (!URL_ || !navigator.onLine) return cached;
+  try {
+    const res = await fetch(`${URL_}/rest/v1/spbu_closed?select=spbu_id,reason,until`, { headers });
+    if (!res.ok) return cached;
+    const list: SpbuClosed[] = await res.json();
+    await set('spbu_closed', list);
+    return list;
+  } catch { return cached; }
 }

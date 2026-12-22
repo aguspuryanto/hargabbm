@@ -260,6 +260,22 @@ h3.card-title { margin: 0 0 10px; font-size: 1rem; color: var(--navy); }
 .map { height: 46vh; min-height: 260px; border-radius: var(--radius); overflow: hidden; z-index: 0; box-shadow: var(--shadow); }
 .spbu-pin { color: #E11D48; filter: drop-shadow(0 2px 2px rgba(0, 0, 0, .3)); }
 .spbu-pin.sel { color: var(--primary); }
+.spbu-pin.dim { color: #98A2B3; }
+.spbu-pin.dim.sel { color: #475467; }
+.spbu-flag { display: inline-block; margin-top: 4px; padding: 2px 8px; border-radius: 999px; font-size: .76rem; font-weight: 700; }
+.flag-sementara { background: #FFF1E3; color: #A14A00; }
+.flag-dilaporkan { background: #F2F4F7; color: #475467; }
+.spbu-list button.dim { color: #98A2B3; }
+.report-link { justify-self: center; gap: 6px; }
+.report-form { display: grid; gap: 12px; }
+.report-form fieldset { border: 0; margin: 0; padding: 0; display: grid; gap: 8px; }
+.choice { display: flex; gap: 10px; align-items: flex-start; padding: 12px; border: 1px solid var(--border); border-radius: 14px; cursor: pointer; }
+.choice.on { border-color: var(--primary); background: #F3F7FF; box-shadow: 0 0 0 3px #D1E0FF; }
+.choice input { margin: 3px 0 0; accent-color: var(--primary); width: 18px; height: 18px; flex: none; }
+.choice b { display: block; color: var(--navy); }
+.choice small { color: var(--muted); font-size: .82rem; }
+.form-error { margin: 0; color: #B42318; font-size: .88rem; font-weight: 600; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .me-dot { width: 18px; height: 18px; border-radius: 50%; background: var(--primary); border: 3px solid #fff;
   box-shadow: 0 0 0 8px rgba(21, 94, 239, .2); }
 .spbu-card { display: flex; align-items: center; gap: 10px; }
