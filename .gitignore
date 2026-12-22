@@ -2,4 +2,6 @@ node_modules
 .next
 .env*.local
 tsconfig.tsbuildinfo
-BBM Pintar Indonesia App Mockup*
+BBM Pintar Indonesia App *
+.cap-build
+out

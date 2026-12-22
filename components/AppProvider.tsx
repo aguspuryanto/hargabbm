@@ -1,4 +1,5 @@
 'use client';
+import { Capacitor } from '@capacitor/core';
 import { createContext, useCallback, useContext, useEffect, useMemo, useState } from 'react';
 import { DEFAULT_REGION, REGIONS, SEED, Price, rp } from '@/lib/data';
 import { sync, flushReports } from '@/lib/store';
@@ -68,7 +69,9 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     setRegionState(savedRegion());
     setNotif('Notification' in window ? Notification.permission : 'unsupported');
     // Service worker hanya di production: di dev, cache-nya bisa menyajikan HTML untuk chunk JS.
-    if (process.env.NODE_ENV === 'production') navigator.serviceWorker?.register('/sw.js');
+    // Di aplikasi Capacitor semua file sudah ada di perangkat, jadi tidak perlu service worker.
+    if (Capacitor.isNativePlatform()) { /* lewati */ }
+    else if (process.env.NODE_ENV === 'production') navigator.serviceWorker?.register('/sw.js');
     else navigator.serviceWorker?.getRegistrations().then(rs => rs.forEach(r => r.unregister()));
     refresh();
     window.addEventListener('online', refresh);

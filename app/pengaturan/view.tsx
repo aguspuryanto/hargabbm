@@ -4,7 +4,7 @@ import { useState } from 'react';
 import { useApp } from '@/components/AppProvider';
 import { Icon } from '@/components/Icon';
 import { Note, RegionSelect, TopBar } from '@/components/ui';
-import { fmtDate } from '@/lib/data';
+import { fmtDate, siteUrl } from '@/lib/data';
 
 const NOTIF_TEXT = {
   granted: 'Aktif. Harga diperiksa setiap aplikasi dibuka.',
@@ -18,7 +18,7 @@ export default function PengaturanView() {
   const [msg, setMsg] = useState('');
 
   async function share() {
-    const data = { title: 'BBM Pintar Indonesia', text: 'Cek harga BBM dan hitung biaya bensin, gratis:', url: location.origin };
+    const data = { title: 'Harga BBM', text: 'Cek harga BBM dan hitung biaya bensin, gratis:', url: siteUrl() };
     try {
       if (navigator.share) await navigator.share(data);
       else { await navigator.clipboard.writeText(data.url); setMsg('Tautan disalin.'); }
@@ -62,7 +62,7 @@ export default function PengaturanView() {
         {msg && <p className="status" role="status">{msg}</p>}
 
         <Note>
-          <p><b>Tentang BBM Pintar Indonesia</b></p>
+          <p><b>Tentang Harga BBM</b></p>
           <p>Layanan informasi gratis dari EzyTekno. Bukan aplikasi resmi Pertamina. Harga bersumber dari pengumuman harga BBM Pertamina dan dapat berbeda di SPBU. Data lokasi SPBU dari OpenStreetMap.</p>
         </Note>
         <Note icon="pump" tone="gray">

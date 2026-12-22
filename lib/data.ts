@@ -38,3 +38,5 @@ export const fmtDate = (d: string) =>
   new Date(d + 'T00:00:00').toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' });
 /** Terima "15,5" maupun "15.5"; kosong atau tidak valid = 0. */
 export const num = (s: string) => Math.max(0, Number(s.replace(',', '.')) || 0);
+/** Alamat situs publik untuk dibagikan (di aplikasi Capacitor, location.origin = localhost). */
+export const siteUrl = () => process.env.NEXT_PUBLIC_SITE_URL || location.origin;

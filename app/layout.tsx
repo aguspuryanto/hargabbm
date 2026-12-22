@@ -7,10 +7,10 @@ import { BottomNav } from '@/components/ui';
 const inter = Inter({ subsets: ['latin'], display: 'swap' });
 
 export const metadata: Metadata = {
-  title: { default: 'HargaBBM', template: '%s · HargaBBM' },
+  title: { default: 'Harga BBM', template: '%s · Harga BBM' },
   description: 'Cek harga BBM terbaru di 40 wilayah Indonesia, hitung biaya perjalanan dan anggaran bensin bulanan, bandingkan harga antarprovinsi, dan cari SPBU terdekat. Gratis, tanpa instal aplikasi.',
-  applicationName: 'HargaBBM',
-  appleWebApp: { capable: true, title: 'HargaBBM', statusBarStyle: 'default' },
+  applicationName: 'Harga BBM',
+  appleWebApp: { capable: true, title: 'Harga BBM', statusBarStyle: 'default' },
 };
 export const viewport: Viewport = { themeColor: '#155EEF', width: 'device-width', initialScale: 1, viewportFit: 'cover' };
 

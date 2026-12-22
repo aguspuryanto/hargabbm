@@ -20,7 +20,7 @@ async function download() {
       console.log('Mencoba', url);
       const res = await fetch(url, {
         method: 'POST', body: new URLSearchParams({ data: QUERY }), signal: AbortSignal.timeout(660_000),
-        headers: { 'User-Agent': 'BBMPintar/1.0 (fetch-spbu script)', Accept: 'application/json' },
+        headers: { 'User-Agent': 'HargaBBM/1.0 (fetch-spbu script)', Accept: 'application/json' },
       });
       if (!res.ok) { console.log('  gagal: HTTP', res.status); continue; }
       const json = JSON.parse(await res.text());

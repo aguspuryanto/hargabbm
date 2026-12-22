@@ -23,6 +23,9 @@ const P: Record<string, React.ReactNode> = {
   flag: <path d="M5 21V4M5 4h12l-2 4 2 4H5" />,
   drop: <path d="M12 3s6 6.3 6 11a6 6 0 0 1-12 0c0-4.7 6-11 6-11z" />,
   locate: <><circle cx="12" cy="12" r="7" /><circle cx="12" cy="12" r="2.5" /><path d="M12 2v3M12 19v3M2 12h3M19 12h3" /></>,
+  arrow: <path d="M5 12h14M13 6l6 6-6 6" />,
+  pinFill: <><path fill="currentColor" stroke="none" d="M12 22s-7.5-6.6-7.5-12.5a7.5 7.5 0 0 1 15 0C19.5 15.4 12 22 12 22z" /><circle cx="12" cy="9.5" r="2.8" fill="#fff" stroke="none" /></>,
+  dropFill: <><path fill="currentColor" stroke="none" d="M12 2.5s6.5 6.8 6.5 11.8a6.5 6.5 0 0 1-13 0C5.5 9.3 12 2.5 12 2.5z" /><path d="M9.2 13.5a3 3 0 0 0 1.6 3" stroke="#fff" strokeOpacity=".75" /></>,
   history: <><path d="M3 12a9 9 0 1 0 3-6.7L3 8" /><path d="M3 3v5h5M12 7v5l3 2" /></>,
 };
 

@@ -4,7 +4,7 @@ import { useState } from 'react';
 import { useApp } from '@/components/AppProvider';
 import { Icon } from '@/components/Icon';
 import { FuelBadge, Note, RegionSelect, TopBar } from '@/components/ui';
-import { fmtDate, rp } from '@/lib/data';
+import { fmtDate, rp, siteUrl } from '@/lib/data';
 
 const ORDER = ['Pertamax', 'Pertamax Turbo', 'Pertamax Green', 'Pertamina Dex', 'Dexlite', 'Pertalite', 'Biosolar'];
 
@@ -18,7 +18,7 @@ export default function HargaView() {
   const share = () => {
     const text = `Harga BBM ${region} (per ${fmtDate(dates.at(-1) ?? mainDate)})\n`
       + rows.map(r => `${r.fuel}: ${rp(r.price)}/liter`).join('\n')
-      + `\n\nCek wilayah lain di BBM Pintar Indonesia: ${location.origin}`;
+      + `\n\nCek wilayah lain di Harga BBM: ${siteUrl()}`;
     window.open('https://wa.me/?text=' + encodeURIComponent(text), '_blank', 'noopener');
   };
 

@@ -21,14 +21,14 @@ const NAV = [
   { href: '/pengaturan', label: 'Pengaturan', icon: 'settings', also: [] },
 ];
 export function BottomNav() {
-  const path = usePathname();
+  const path = usePathname().replace(/(.)\/$/, '$1'); // build aplikasi memakai trailing slash
   return (
     <nav className="bottomnav" aria-label="Menu utama">
       {NAV.map(n => {
         const active = path === n.href || n.also.includes(path);
         return (
           <Link key={n.href} href={n.href} aria-current={active ? 'page' : undefined}>
-            <Icon name={n.icon} size={24} />
+            <Icon name={n.icon} size={26} className={`ic-${n.icon}`} />
             <span>{n.label}</span>
           </Link>
         );

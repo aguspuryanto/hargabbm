@@ -1,3 +1,30 @@
-{"name":"bbm-pintar","private":true,"scripts":{"dev":"next dev","build":"next build","start":"next start","spbu":"node scripts/fetch-spbu.mjs"},
-"dependencies":{"next":"^15.5.9","react":"^19.2.1","react-dom":"^19.2.1","leaflet":"^1.9.4"},
-"devDependencies":{"typescript":"^5.6.0","@types/node":"^22.0.0","@types/react":"^19.0.0","@types/react-dom":"^19.0.0","@types/leaflet":"^1.9.0"}}
+{
+  "name": "bbm-pintar",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "spbu": "node scripts/fetch-spbu.mjs",
+    "build:app": "node scripts/build-app.mjs",
+    "android": "npx cap open android",
+    "ios": "npx cap open ios"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.7.1",
+    "@capacitor/core": "^8.7.1",
+    "@capacitor/ios": "^8.7.1",
+    "leaflet": "^1.9.4",
+    "next": "^15.5.9",
+    "react": "^19.2.1",
+    "react-dom": "^19.2.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.7.1",
+    "@types/leaflet": "^1.9.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.6.0"
+  }
+}
